@@ -23,18 +23,16 @@ Simple architecture and clean code structure.
 
 
 #  Project Structure
+
 Web-Application-Firewall/
-│
-├── app.py            # Main WAF logic and request handling
-├── rules.json        # Security rules (regex or string patterns)
-│
-├── templates/        # Optional HTML templates
-│   └── index.html
-│
-├── static/           # Optional CSS / JS assets
+├── app.py
+├── rules.json
+├── LICENSE
+├── static/
 │   └── style.css
-│
-└── LICENSE           # BSD-2-Clause license
+└── templates/
+    └── index.html
+
 
 
 # Installation
@@ -42,6 +40,7 @@ Web-Application-Firewall/
 Clone the repository
 
 git clone https://github.com/Sanjay7654/Web-Application-Firewall.git
+
 cd Web-Application-Firewall
 
 Install dependencies
