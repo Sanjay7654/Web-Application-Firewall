@@ -34,7 +34,6 @@ Web-Application-Firewall/
     └── index.html
 
 
-
 # Installation
 
 Clone the repository
